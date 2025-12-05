@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #1f2937;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0;
+  height: 10vh;
+}
+header .btnAdote {
+  background-color: #f97415;
+  color: #ffffff;
+  padding: 1rem;
+  font-size: 1.25rem;
+  border-radius: 10px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+article {
+  border: solid red;
+  display: flex;
+  height: 50vh;
+}
+article .infoPet {
+  border: solid;
+}
+article .infoPet #nomeDoPet {
+  color: #f97415;
+}/*# sourceMappingURL=style.css.map */
